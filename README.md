@@ -1,3 +1,5 @@
+[![AgentAudit: Safe](https://img.shields.io/badge/AgentAudit-Safe-green?logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiIgdmlld0JveD0iMCAwIDE2IDE2Ij48cGF0aCBmaWxsPSIjZmZmIiBkPSJNOCAxQTcgNyAwIDEgMCA4IDE1QTcgNyAwIDEgMCA4IDFaTTcgMTFMNCAxMEw1IDhMNyA5TDExIDRMMTIgNkw3IDExWiIvPjwvc3ZnPg==)](https://www.agentaudit.dev/package/web-eval-agent)
+
 # ⚠️ PROJECT HAS BEEN SUNSET ⚠️
 
 ## This project has been discontinued. We're building something new at [withrefresh.com](https://withrefresh.com)
