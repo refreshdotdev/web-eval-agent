@@ -199,3 +199,8 @@ We're refining this, please open an issue if you have any issues!
 ---
 
 Built with <3 @ [operative.sh](https://www.operative.sh)
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/operative-sh-web-eval-agent).
+
